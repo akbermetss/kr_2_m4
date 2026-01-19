@@ -1,0 +1,59 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    align-items: center;
+    padding: 0px 200px ;
+}
+h2 {
+    color: rgb(74, 74, 74);
+    margin-top: 40px;
+}
+#colors {
+    margin-bottom: 50px;
+   
+}
+#colors button {
+    margin: 5px;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 10px;
+    border: 1px;
+    font-size: 18px;
+}
+
+.wrapper {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 50px;
+}
+
+#box {
+    width: 100px;
+    height: 100px;
+    background-color: rgb(177, 101, 60);
+}
+
+#counter {
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+#toggleBtn {
+    width: 100px;
+    height: 30px;
+    background-color:rgb(114, 114, 114);
+    border-radius: 10px;
+    border: none;
+    color: aliceblue;
+    font-size: 18px;
+}
+#jsonBtn {
+    width: 200px;
+    height: 50px;
+    background-color: rgb(138, 43, 226);
+    color: aliceblue;
+    font-size: 20px;
+    border-radius: 10px;
+    border: none;
+}
